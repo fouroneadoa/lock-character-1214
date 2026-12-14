@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/fouroneadoa/lock-character-1214/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 [![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/fouroneadoa/lock-character-1214/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 
-One reusable AI video formula (996 characters, cap 1,000) that keeps an
+One reusable AI video formula (998 characters, cap 1,000) that keeps an
 original animated character recognizable in every shot with one steady
 voice and a polished finish.
 
